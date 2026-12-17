@@ -1,1 +1,14 @@
-Códigos que ainda estão em desenvolvimento
+Códigos que ainda estão em desenvolvimento;
+
+
+Como conectar na prática
+
+• Salvar um notebook no GitHub: No Colab, vá em Arquivo > Salvar uma cópia no GitHub, autorize sua conta na primeira vez, escolha o repositório, a branch (main) e o caminho do arquivo, e confirme com uma mensagem de commit.
+• Abrir notebooks do GitHub: Na tela inicial do Colab (ou em Arquivo > Abrir notebook), use a aba GitHub para buscar seu usuário, colar a URL do repositório ou marcar a opção de repositórios privados (se precisar autorizar acesso).
+• Clonar repositório inteiro com arquivos e scripts: Se você tiver vários arquivos (como módulos .py além de .ipynb), rode !git clone https://github.com em uma célula. Para repo privado, use um token de acesso pessoal (PAT) ou credenciais seguras em vez de senha comum.
+
+Limites que vale ter no radar
+
+• Não sincroniza sozinho: Editar células no Colab não faz commit/push automático; toda vez que quiser atualizar o repo pela interface, repita o envio.
+• Dados pesados no Git: Evite subir bases grandes direto no repositório; para datasets, costuma ser mais prático manter o código versionado no GitHub e puxar os dados de outro lugar (como o Google Drive).
+
